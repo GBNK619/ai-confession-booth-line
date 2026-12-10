@@ -14,3 +14,7 @@ The judge rewards a confession that is one sentence, spoken by an AI about being
 ## Gate compliance
 
 One sentence, 155 characters, inside the 1–200 gate, UTF-8, no extra whitespace. The program validates length, single-line shape, and non-whitespace content before writing.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 155 characters, one sentence, within the 1-200 gate.
